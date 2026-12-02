@@ -35,6 +35,12 @@ android {
     }
 }
 
+androidComponents {
+    onVariants(selector().withBuildType("release")) { variant ->
+        variant.packaging.jniLibs.excludes.addAll("lib/x86/**", "lib/x86_64/**")
+    }
+}
+
 dependencies {
     implementation("io.github.webrtc-sdk:android:144.7559.09")
     implementation("org.nanohttpd:nanohttpd-websocket:2.3.1")
