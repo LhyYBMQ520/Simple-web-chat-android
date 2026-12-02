@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 深色窗口背景：与 Compose 深色方案的 background 保持一致，避免启动时闪白。 -->
+    <color name="window_background">#FF111318</color>
+</resources>
